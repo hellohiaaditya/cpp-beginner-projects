@@ -49,6 +49,7 @@ void pyramid(int n) {
             
         //     std::cout << "*";
         // }
+        
 
         std::cout << "\n";
     }
